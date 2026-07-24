@@ -1,6 +1,6 @@
-# Backend Skill Checkpoint Express Server
+# Backend Express Server for Quara
 
-Minimal Express API for managing questions and answers backed by PostgreSQL.
+Minimal Express API for managing questions and answers in Quara like webpage backed by PostgreSQL.
 
 ## Overview
 
